@@ -1,0 +1,23 @@
+{
+  "query": [
+    {
+      "serveronline": 1,
+      "success": true,
+      "data": {
+        "hostname": "HopeSide Roleplay || New Face",
+        "address": "167.71.207.168:7777",
+        "online_players": 0,
+        "maximum_online_players": 50,
+        "mode": "HRP v2.0",
+        "language": "Indonesia",
+        "lagcomp": "On",
+        "version": "omp 1.4.0.2795",
+        "weather": "3",
+        "weburl": "www.rl-rp.info",
+        "worldtime": "23:00",
+        "password": false,
+        "added": "2025-11-08 11:40:02"
+      }
+    }
+  ]
+}
